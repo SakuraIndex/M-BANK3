@@ -1,8 +1,8 @@
 {
   "index_key": "mbank3",
   "label": "M-BANK3",
-  "pct_intraday": 0.4683,
+  "pct_intraday": 0.8409,
   "basis": "prev_close",
   "unit": "percent",
-  "updated_at": "2026-12-29T13:51:30.334731+09:00"
+  "updated_at": "2026-12-29T22:10:01.739830+09:00"
 }
